@@ -1,0 +1,2029 @@
+{
+  "logo": {
+    "id": 1,
+    "title": "Restaurant"
+  },
+
+  "navbars": [
+    { "id": 1, "lang": "en", "title": "Home", "route": "/" },
+    { "id": 2, "lang": "en", "title": "Menu", "route": "/menu" },
+    { "id": 3, "lang": "en", "title": "About Us", "route": "/about" },
+    { "id": 4, "lang": "en", "title": "Contact", "route": "/contact" },
+    { "id": 5, "lang": "en", "title": "Book a Table", "route": "/book" },
+
+    { "id": 6, "lang": "am", "title": "Գլխավոր էջ", "route": "/" },
+    { "id": 7, "lang": "am", "title": "Մենյու", "route": "/menu" },
+    { "id": 8, "lang": "am", "title": "Մեր մասին", "route": "/about" },
+    { "id": 9, "lang": "am", "title": "Կոնտակտներ", "route": "/contact" },
+    { "id": 10, "lang": "am", "title": "Ամրագրել սեղան", "route": "/book" },
+
+    { "id": 11, "lang": "ru", "title": "Главная", "route": "/" },
+    { "id": 12, "lang": "ru", "title": "Меню", "route": "/menu" },
+    { "id": 13, "lang": "ru", "title": "О нас", "route": "/about" },
+    { "id": 14, "lang": "ru", "title": "Контакты", "route": "/contact" },
+    { "id": 15, "lang": "ru", "title": "Забронировать стол", "route": "/book" }
+  ],
+
+  "langs": [
+    { "id": 1, "code": "en" },
+    { "id": 2, "code": "am" },
+    { "id": 3, "code": "ru" }
+  ],
+
+  "homepage_slider": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "Welcome to  Our Restaurant",
+      "description": "Fine Dining Experience",
+      "button": "Book a Table",
+      "image": "images/homepage/slider/slide1.jpg"
+    },
+    {
+      "id": 2,
+      "lang": "en",
+      "title": "A Cozy Place for Every Occasion",
+      "description": "Perfect atmosphere for family dinners, dates, and celebrations.",
+      "button": "Book a Table",
+      "image": "images/homepage/slider/slide2.jpg"
+    },
+    {
+      "id": 3,
+      "lang": "en",
+      "title": "Taste the Art of Fine Dining",
+      "description": "Fresh ingredients, master chefs, and unforgettable flavors in every dish.",
+      "button": "Book a Table",
+      "image": "images/homepage/slider/slide3.jpg"
+    },
+    {
+      "id": 4,
+      "lang": "am",
+      "title": "Բարի Գալուստ Մեր Ռեստորանտ",
+      "description": "Գեղեցիկ ճաշի փորձ։",
+      "button": "Ամրագրել սեղան",
+      "image": "images/homepage/slider/slide1.jpg"
+    },
+    {
+      "id": 5,
+      "lang": "am",
+      "title": "Համերի իսկական արվեստ",
+      "description": "Թարմ մթերք, փորձառու խոհարարներ և անմոռանալի ուտեստներ։",
+      "button": "Ամրագրել սեղան",
+      "image": "images/homepage/slider/slide2.jpg"
+    },
+    {
+      "id": 6,
+      "lang": "am",
+      "title": "Ջերմ միջավայր յուրաքանչյուր պահի համար",
+      "description": "Ընտանեկան ընթրիքների, հանդիպումների և տոնակատարությունների համար։",
+      "button": "Ամրագրել սեղան",
+      "image": "images/homepage/slider/slide3.jpg"
+    },
+    {
+      "id": 7,
+      "lang": "ru",
+      "title": "Добро пожаловать в наш ресторан",
+      "description": "Изысканный ужин",
+      "button": "Забронировать стол",
+      "image": "images/homepage/slider/slide1.jpg"
+    },
+    {
+      "id": 8,
+      "lang": "ru",
+      "title": "Искусство настоящей кухни",
+      "description": "Свежие продукты, талантливые повара и изысканные блюда.",
+      "button": "Забронировать стол",
+      "image": "images/homepage/slider/slide2.jpg"
+    },
+    {
+      "id": 9,
+      "lang": "ru",
+      "title": "Уют и вкус в каждом моменте",
+      "description": "Идеальное место для встреч, семейных ужинов и праздников.",
+      "button": "Забронировать стол",
+      "image": "images/homepage/slider/slide3.jpg"
+    }
+  ],
+
+  "homepage_our_specials_heading": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "Our Specials"
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "title": "Մեր առաջարկներ"
+    },
+    {
+      "id": 3,
+      "lang": "ru",
+      "title": "Наши специальные предложения"
+    }
+  ],
+  "homepage_our_specials": [
+    {
+      "id": 1,
+      "lang": "en",
+      "name": "Grilled Steak",
+      "description": "With rosemary & garlic",
+      "price": 29,
+      "image": "/images/homepage/ourspecials/steak.jpg"
+    },
+    {
+      "id": 2,
+      "lang": "en",
+      "name": "Seafood Pasta",
+      "description": "With prawns & scallops",
+      "price": 24,
+      "image": "/images/homepage/ourspecials/pasta.jpg"
+    },
+    {
+      "id": 3,
+      "lang": "en",
+      "name": "Chef's Salad",
+      "description": "Fresh & Organic",
+      "price": 18,
+      "image": "/images/homepage/ourspecials/salad.jpg"
+    },
+    {
+      "id": 4,
+      "lang": "am",
+      "name": "Գրիլ արված սթեյք",
+      "description": "Ռոզմարինով և սխտորով",
+      "price": 29,
+      "image": "/images/homepage/ourspecials/steak.jpg"
+    },
+    {
+      "id": 5,
+      "lang": "am",
+      "name": "Ծովամթերքով պաստա",
+      "description": "Մանրածովախեցգետիններով և սկալոպներով",
+      "price": 24,
+      "image": "/images/homepage/ourspecials/pasta.jpg"
+    },
+    {
+      "id": 6,
+      "lang": "am",
+      "name": "Շեֆ-խոհարարի աղցան",
+      "description": "Թարմ և օրգանիկ",
+      "price": 18,
+      "image": "/images/homepage/ourspecials/salad.jpg"
+    },
+    {
+      "id": 7,
+      "lang": "ru",
+      "name": "Стейк на гриле",
+      "description": "С розмарином и чесноком",
+      "price": 29,
+      "image": "/images/homepage/ourspecials/steak.jpg"
+    },
+    {
+      "id": 8,
+      "lang": "ru",
+      "name": "Паста с морепродуктами",
+      "description": "С креветками и морскими гребешками",
+      "price": 24,
+      "image": "/images/homepage/ourspecials/pasta.jpg"
+    },
+    {
+      "id": 9,
+      "lang": "ru",
+      "name": "Салат от шеф-повара",
+      "description": "Свежий и органический",
+      "price": 18,
+      "image": "/images/homepage/ourspecials/salad.jpg"
+    }
+  ],
+
+  "homepage_about_us": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "About Us",
+      "subtitle": "A Culinary Journey",
+      "description": "Experience the best in fine dining, with exquisite dishes and a warm, inviting atmosphere. Our chefs craft every meal with passion, using only the finest ingredients.",
+
+      "booking": {
+        "title": "Book Your Table",
+        "fields": {
+          "name": "Name",
+          "email": "Email",
+          "date": "Date",
+          "time": "Time",
+          "guests": "Guests"
+        },
+        "button": "Book Now"
+      },
+
+      "image": "images/homepage/aboutus/wine.jpg"
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "title": "Մեր մասին",
+      "subtitle": "Խոհարարական ճանապարհորդություն",
+      "description": "Վայելեք բարձրակարգ խոհանոցը՝ նուրբ ուտեստներով և ջերմ միջավայրով։ Մեր խոհարարները յուրաքանչյուր ուտեստ պատրաստում են սիրով՝ օգտագործելով լավագույն մթերքները։",
+
+      "booking": {
+        "title": "Ամրագրել սեղան",
+        "fields": {
+          "name": "Անուն",
+          "email": "Էլ․ փոստ",
+          "date": "Ամսաթիվ",
+          "time": "Ժամ",
+          "guests": "Հյուրեր"
+        },
+        "button": "Ամրագրել"
+      },
+
+      "image": "images/homepage/aboutus/wine.jpg"
+    },
+    {
+      "id": 3,
+      "lang": "ru",
+      "title": "О нас",
+      "subtitle": "Кулинарное путешествие",
+      "description": "Откройте для себя изысканную кухню, утончённые блюда и тёплую атмосферу. Наши повара готовят каждое блюдо с любовью, используя только лучшие ингредиенты.",
+
+      "booking": {
+        "title": "Забронировать стол",
+        "fields": {
+          "name": "Имя",
+          "email": "Эл. почта",
+          "date": "Дата",
+          "time": "Время",
+          "guests": "Гостей"
+        },
+        "button": "Забронировать"
+      },
+
+      "image": "images/homepage/aboutus/wine.jpg"
+    }
+  ],
+
+  "contactpage_lable": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "Contact Us",
+      "form_input_placeholder_name": "Your Name",
+      "form_input_placeholder_email": "you@example.com",
+      "form_input_placeholder_message": "Write your message here...",
+      "form_send_successfully": "Your message has been sent successfully",
+      "form_send_error": "An error occurred. Please try again.",
+      "btn_text": "Send Message",
+
+      "info_title": "Get in Touch",
+      "address": "Sevan(Teryan 2) Armenia",
+      "phone": "+374 77 075 745",
+      "email": "info@restaurant.com",
+
+      "map": {
+        "title": "Our Location",
+        "lat": 40.1872,
+        "lng": 44.5152,
+        "zoom": 15,
+        "iframe": "https://www.google.com/maps?q=40.1872,44.5152&z=15&output=embed"
+      }
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "title": "Կապ մեզ հետ",
+      "form_input_placeholder_name": "Ձեր անունը",
+      "form_input_placeholder_email": "you@example.com",
+      "form_input_placeholder_message": "Գրեք ձեր հաղորդագրությունը այստեղ...",
+      "form_send_successfully": "Ձեր հաղորդագրությունը հաջողությամբ ուղարկվեց",
+      "form_send_error": "Սխալ է տեղի ունեցել։ Խնդրում ենք փորձել կրկին։",
+      "btn_text": "Ուղարկել հաղորդագրությունը",
+
+      "info_title": "Կապ հաստատեք",
+      "address": "Սևան(Տերյան 2) Հայաստան",
+      "phone": "+374 99 999 999",
+      "email": "info@restaurant.com",
+
+      "map": {
+        "title": "Մեր գտնվելու վայրը",
+        "lat": 40.1872,
+        "lng": 44.5152,
+        "zoom": 15,
+        "iframe": "https://www.google.com/maps?q=40.1872,44.5152&z=15&output=embed"
+      }
+    },
+    {
+      "id": 3,
+      "lang": "ru",
+      "title": "Свяжитесь с нами",
+      "form_input_placeholder_name": "Ваше имя",
+      "form_input_placeholder_email": "you@example.com",
+      "form_input_placeholder_message": "Напишите ваше сообщение здесь...",
+      "form_send_successfully": "Ваше сообщение успешно отправлено",
+      "form_send_error": "Произошла ошибка. Пожалуйста, попробуйте еще раз.",
+      "btn_text": "Отправить сообщение",
+
+      "info_title": "Связаться с нами",
+      "address": "(Севан Теряна 2) Армения",
+      "phone": "+374 99 999 999",
+      "email": "info@restaurant.com",
+
+      "map": {
+        "title": "Наше местоположение",
+        "lat": 40.1872,
+        "lng": 44.5152,
+        "zoom": 15,
+        "iframe": "https://www.google.com/maps?q=40.1872,44.5152&z=15&output=embed"
+      }
+    }
+  ],
+
+  "about_hero": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "About US",
+      "image": "/images/aboutpage/abouthero/about.jpg"
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "title": "ՄԵՐ ՄԱՍԻՆ",
+      "image": "/images/aboutpage/abouthero/about.jpg"
+    },
+    {
+      "id": 3,
+      "lang": "ru",
+      "title": "О НАС",
+      "image": "/images/aboutpage/abouthero/about.jpg"
+    }
+  ],
+  "about_team": [
+    {
+      "id": 1,
+      "lang": "en",
+      "name": "Hayk Arustamyan",
+      "profession": "Director",
+      "image": "/images/aboutpage/aboutteam/team1.jpg"
+    },
+    {
+      "id": 2,
+      "lang": "en",
+      "name": "Anna Hakobyan",
+      "profession": "Manager",
+      "image": "/images/aboutpage/aboutteam/team2.jpg"
+    },
+    {
+      "id": 3,
+      "lang": "en",
+      "name": "Ani Meloyan",
+      "profession": "Waitress",
+      "image": "/images/aboutpage/aboutteam/team3.jpg"
+    },
+    {
+      "id": 4,
+      "lang": "en",
+      "name": "Ara Stepanyan",
+      "profession": "Waiter",
+      "image": "/images/aboutpage/aboutteam/team4.jpg"
+    },
+    {
+      "id": 5,
+      "lang": "en",
+      "name": "Anahit Babayan",
+      "profession": "Assistant Manager",
+      "image": "/images/aboutpage/aboutteam/team5.jpg"
+    },
+    {
+      "id": 6,
+      "lang": "en",
+      "name": "Sona Babayan",
+      "profession": "Waitress",
+      "image": "/images/aboutpage/aboutteam/team6.jpg"
+    },
+    {
+      "id": 7,
+      "lang": "en",
+      "name": "Gayane Balayan",
+      "profession": "Waitress",
+      "image": "/images/aboutpage/aboutteam/team7.jpg"
+    },
+    {
+      "id": 8,
+      "lang": "en",
+      "name": "Ara Avetisyan",
+      "profession": "Waiter",
+      "image": "/images/aboutpage/aboutteam/team8.jpg"
+    },
+    {
+      "id": 9,
+      "lang": "en",
+      "name": "Suren Khazaryan",
+      "profession": "Manager",
+      "image": "/images/aboutpage/aboutteam/team9.jpg"
+    },
+    {
+      "id": 10,
+      "lang": "en",
+      "name": "Karen Grigoryan",
+      "profession": "Waiter",
+      "image": "/images/aboutpage/aboutteam/team10.jpg"
+    },
+
+    {
+      "id": 11,
+      "lang": "am",
+      "name": "Հայկ Արուստամյան",
+      "profession": "Տնօրեն",
+      "image": "/images/aboutpage/aboutteam/team1.jpg"
+    },
+    {
+      "id": 12,
+      "lang": "am",
+      "name": "Աննա Հակոբյան",
+      "profession": "Մենեջեր",
+      "image": "/images/aboutpage/aboutteam/team2.jpg"
+    },
+    {
+      "id": 13,
+      "lang": "am",
+      "name": "Անի Մելոյան",
+      "profession": "Մատուցողուհի",
+      "image": "/images/aboutpage/aboutteam/team3.jpg"
+    },
+    {
+      "id": 14,
+      "lang": "am",
+      "name": "Արա Ստեփանյան",
+      "profession": "Մատուցող",
+      "image": "/images/aboutpage/aboutteam/team4.jpg"
+    },
+    {
+      "id": 15,
+      "lang": "am",
+      "name": "Անահիտ Բաբայան",
+      "profession": "Փոխտնօրեն",
+      "image": "/images/aboutpage/aboutteam/team5.jpg"
+    },
+    {
+      "id": 16,
+      "lang": "am",
+      "name": "Սոնա Բաբայան",
+      "profession": "Մատուցողուհի",
+      "image": "/images/aboutpage/aboutteam/team6.jpg"
+    },
+    {
+      "id": 17,
+      "lang": "am",
+      "name": "Գայանե Բալայան",
+      "profession": "Մատուցողուհի",
+      "image": "/images/aboutpage/aboutteam/team7.jpg"
+    },
+    {
+      "id": 18,
+      "lang": "am",
+      "name": "Արա Ավետիսյան",
+      "profession": "Մատուցող",
+      "image": "/images/aboutpage/aboutteam/team8.jpg"
+    },
+    {
+      "id": 19,
+      "lang": "am",
+      "name": "Սուրեն Խազարյան",
+      "profession": "Մենեջեր",
+      "image": "/images/aboutpage/aboutteam/team9.jpg"
+    },
+    {
+      "id": 20,
+      "lang": "am",
+      "name": "Կարեն Գրիգորյան",
+      "profession": "Մատուցող",
+      "image": "/images/aboutpage/aboutteam/team10.jpg"
+    },
+
+    {
+      "id": 21,
+      "lang": "ru",
+      "name": "Айк Арустамян",
+      "profession": "Директор",
+      "image": "/images/aboutpage/aboutteam/team1.jpg"
+    },
+    {
+      "id": 22,
+      "lang": "ru",
+      "name": "Анна Акобян",
+      "profession": "Менеджер",
+      "image": "/images/aboutpage/aboutteam/team2.jpg"
+    },
+    {
+      "id": 23,
+      "lang": "ru",
+      "name": "Ани Мелоян",
+      "profession": "Официантка",
+      "image": "/images/aboutpage/aboutteam/team3.jpg"
+    },
+    {
+      "id": 24,
+      "lang": "ru",
+      "name": "Ара Степанян",
+      "profession": "Официант",
+      "image": "/images/aboutpage/aboutteam/team4.jpg"
+    },
+    {
+      "id": 25,
+      "lang": "ru",
+      "name": "Анаит Бабаян",
+      "profession": "Помощник менеджера",
+      "image": "/images/aboutpage/aboutteam/team5.jpg"
+    },
+    {
+      "id": 26,
+      "lang": "ru",
+      "name": "Сона Бабаян",
+      "profession": "Официантка",
+      "image": "/images/aboutpage/aboutteam/team6.jpg"
+    },
+    {
+      "id": 27,
+      "lang": "ru",
+      "name": "Гаяне Балаян",
+      "profession": "Официантка",
+      "image": "/images/aboutpage/aboutteam/team7.jpg"
+    },
+    {
+      "id": 28,
+      "lang": "ru",
+      "name": "Ара Аветисян",
+      "profession": "Официант",
+      "image": "/images/aboutpage/aboutteam/team8.jpg"
+    },
+    {
+      "id": 29,
+      "lang": "ru",
+      "name": "Сурен Хазарян",
+      "profession": "Менеджер",
+      "image": "/images/aboutpage/aboutteam/team9.jpg"
+    },
+    {
+      "id": 30,
+      "lang": "ru",
+      "name": "Карен Григорян",
+      "profession": "Официант",
+      "image": "/images/aboutpage/aboutteam/team10.jpg"
+    }
+  ],
+
+  "about_parallax_section": [
+    {
+      "id": 1,
+      "lang": "en",
+      "subtitle": "RESTAURANT",
+      "description": "Restaurant was founded on April 1, 2009. For more than 40 years, our team has been preserving the authentic taste of gyros, combining traditional recipes with modern culinary techniques. Today, Mr. Gyros operates in 17 locations and continues to grow while staying true to quality and flavor.",
+      "parallax": {
+        "background_image": "/images/aboutpage/parallax/about-parallax.jpg",
+        "overlay_title": "Our Story",
+        "overlay_text": "Restaurant  is a symbol of quality, tradition, and passion. From carefully selected ingredients to unique spices, every dish reflects our commitment to excellence."
+      }
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "subtitle": "RESTAURANT",
+      "description": "RESTAURANT-ը հիմնադրվել է 2009 թվականի ապրիլի 1-ին։ Ավելի քան 40 տարի մեր թիմը պահպանում է գիրոսի իսկական համը՝ համադրելով ավանդական բաղադրատոմսերը ժամանակակից խոհարարական մոտեցումների հետ։ Այսօր Mr. Gyros-ը գործում է 17 մասնաճյուղում և շարունակում է զարգանալ՝ հավատարիմ մնալով որակին և համին։",
+      "parallax": {
+        "background_image": "/images/aboutpage/parallax/about-parallax.jpg",
+        "overlay_title": "Մեր պատմությունը",
+        "overlay_text": "Ռեստորանը-ը որակի, ավանդույթի և նվիրվածության խորհրդանիշ է։ Զգուշորեն ընտրված բաղադրիչներից մինչև յուրահատուկ համեմունքներ՝ յուրաքանչյուր ուտեստ արտացոլում է մեր արժեքները։"
+      }
+    },
+    {
+      "id": 3,
+      "lang": "ru",
+      "subtitle": "RESTAURANT",
+      "description": "Компания RESTAURANT была основана 1 апреля 2009 года. Более 40 лет наша команда сохраняет подлинный вкус гироса, сочетая традиционные рецепты с современными кулинарными подходами. Сегодня Mr. Gyros представлен в 17 филиалах и продолжает развиваться, оставаясь верным качеству и вкусу.",
+      "button_text": "Узнать больше",
+      "parallax": {
+        "background_image": "/images/aboutpage/parallax/about-parallax.jpg",
+        "overlay_title": "Наша история",
+        "overlay_text": "RESTAURANT — это символ качества, традиций и страсти. От тщательно отобранных ингредиентов до уникальных специй — каждое блюдо отражает наше стремление к совершенству."
+      }
+    }
+  ],
+
+  "about_info_section": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "Our Philosophy",
+      "text": "Our main goal is to serve high-quality food made with love and dedication. We carefully select ingredients and follow authentic recipes to ensure unforgettable taste and experience."
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "title": "Մեր փիլիսոփայությունը",
+      "text": "Մեր գլխավոր նպատակն է մատուցել բարձրորակ ուտեստներ՝ պատրաստված սիրով և նվիրումով։ Մենք ուշադիր ընտրում ենք բաղադրիչները և հետևում ավանդական բաղադրատոմսերին՝ ապահովելով անմոռանալի համ և փորձառություն։"
+    },
+    {
+      "id": 3,
+      "lang": "ru",
+      "title": "Наша философия",
+      "text": "Наша главная цель — предлагать высококачественные блюда, приготовленные с любовью и вниманием. Мы тщательно подбираем ингредиенты и следуем традиционным рецептам."
+    }
+  ],
+
+  "menu_page_heading": [
+    { "id": 1, "lang": "en", "title": "Our Specials" },
+    { "id": 2, "lang": "am", "title": "Մեր առաջարկները" },
+    { "id": 3, "lang": "ru", "title": "Наши предложения" }
+  ],
+
+  "menu_categories": [
+    {
+      "id": 1,
+      "slug": "steak",
+      "lang": "en",
+      "title": "Grilled Steak",
+      "image": "/images/menu/categories/steak.jpg"
+    },
+    {
+      "id": 2,
+      "slug": "pasta",
+      "lang": "en",
+      "title": "Seafood Pasta",
+      "image": "/images/menu/categories/pasta.jpg"
+    },
+    {
+      "id": 3,
+      "slug": "salad",
+      "lang": "en",
+      "title": "Chef's Salad",
+      "image": "/images/menu/categories/salad.jpg"
+    },
+    {
+      "id": 4,
+      "slug": "սթեյք",
+      "lang": "am",
+      "title": "Խորոված սթեյք",
+      "image": "/images/menu/categories/steak.jpg"
+    },
+    {
+      "id": 2,
+      "slug": "պաստա",
+      "lang": "am",
+      "title": "Ծովամթերքի մակարոնեղեն",
+      "image": "/images/menu/categories/pasta.jpg"
+    },
+    {
+      "id": 3,
+      "slug": "աղցան",
+      "lang": "am",
+      "title": "Խոհարարի աղցան",
+      "image": "/images/menu/categories/salad.jpg"
+    },
+    {
+      "id": 5,
+      "slug": "стейк",
+      "lang": "ru",
+      "title": "Жареный стейк",
+      "image": "/images/menu/categories/steak.jpg"
+    },
+    {
+      "id": 6,
+      "slug": "макароны",
+      "lang": "ru",
+      "title": "Паста с морепродуктами",
+      "image": "/images/menu/categories/pasta.jpg"
+    },
+    {
+      "id": 7,
+      "slug": "салат",
+      "lang": "ru",
+      "title": "Салат от шеф-повара",
+      "image": "/images/menu/categories/salad.jpg"
+    }
+  ],
+
+  "menu_items": [
+    {
+      "id": 1,
+      "category": "steak",
+      "lang": "en",
+      "name": "Ribeye Steak",
+      "description": "Juicy ribeye grilled to perfection",
+      "price": 32,
+      "image": "/images/menu/steak/1.jpg"
+    },
+    {
+      "id": 2,
+      "category": "steak",
+      "lang": "en",
+      "name": "T-Bone Steak",
+      "description": "Classic T-bone with herbs",
+      "price": 35,
+      "image": "/images/menu/steak/2.jpg"
+    },
+    {
+      "id": 3,
+      "category": "steak",
+      "lang": "en",
+      "name": "Sirloin Steak",
+      "description": "Lean sirloin grilled medium",
+      "price": 28,
+      "image": "/images/menu/steak/3.jpg"
+    },
+    {
+      "id": 4,
+      "category": "steak",
+      "lang": "en",
+      "name": "Filet Mignon",
+      "description": "Tender filet with garlic butter",
+      "price": 38,
+      "image": "/images/menu/steak/4.jpg"
+    },
+    {
+      "id": 5,
+      "category": "steak",
+      "lang": "en",
+      "name": "Porterhouse Steak",
+      "description": "Generous cut for two",
+      "price": 42,
+      "image": "/images/menu/steak/5.jpg"
+    },
+    {
+      "id": 6,
+      "category": "steak",
+      "lang": "en",
+      "name": "Flat Iron Steak",
+      "description": "Full flavor, grilled to order",
+      "price": 30,
+      "image": "/images/menu/steak/6.jpg"
+    },
+    {
+      "id": 7,
+      "category": "steak",
+      "lang": "en",
+      "name": "Denver Steak",
+      "description": "Juicy, tender cut with herbs",
+      "price": 31,
+      "image": "/images/menu/steak/7.jpg"
+    },
+    {
+      "id": 8,
+      "category": "steak",
+      "lang": "en",
+      "name": "Top Sirloin",
+      "description": "Lean and flavorful",
+      "price": 29,
+      "image": "/images/menu/steak/8.jpg"
+    },
+    {
+      "id": 9,
+      "category": "steak",
+      "lang": "en",
+      "name": "Hanger Steak",
+      "description": "Rich beefy flavor",
+      "price": 33,
+      "image": "/images/menu/steak/9.jpg"
+    },
+    {
+      "id": 10,
+      "category": "steak",
+      "lang": "en",
+      "name": "Skirt Steak",
+      "description": "Marinated for bold taste",
+      "price": 28,
+      "image": "/images/menu/steak/10.jpg"
+    },
+    {
+      "id": 11,
+      "category": "steak",
+      "lang": "en",
+      "name": "Chuck Eye Steak",
+      "de    scription": "Budget-friendly delicious cut",
+      "price": 26,
+      "image": "/images/menu/steak/11.jpg"
+    },
+    {
+      "id": 12,
+      "category": "steak",
+      "lang": "en",
+      "name": "Tri-Tip Steak",
+      "description": "Smoky flavor grilled",
+      "price": 30,
+      "image": "/images/menu/steak/12.jpg"
+    },
+    {
+      "id": 13,
+      "category": "steak",
+      "lang": "en",
+      "name": "Blade Steak",
+      "description": "Rich and tender cut",
+      "price": 27,
+      "image": "/images/menu/steak/13.jpg"
+    },
+    {
+      "id": 14,
+      "category": "steak",
+      "lang": "en",
+      "name": "Rump Steak",
+      "description": "Full-bodied flavor",
+      "price": 29,
+      "image": "/images/menu/steak/14.jpg"
+    },
+    {
+      "id": 15,
+      "category": "steak",
+      "lang": "en",
+      "name": "Flat Steak",
+      "description": "Juicy and tender",
+      "price": 28,
+      "image": "/images/menu/steak/15.jpg"
+    },
+
+    {
+      "id": 16,
+      "category": "steak",
+      "lang": "am",
+      "name": "Ռիբայ սթեյք",
+      "description": "Աղի ու հյութալի ռիբայ՝ իդեալական քամած",
+      "price": 32,
+      "image": "/images/menu/steak/1.jpg"
+    },
+    {
+      "id": 17,
+      "category": "steak",
+      "lang": "am",
+      "name": "Թի-Բոն սթեյք",
+      "description": "Բնօրինակ Թի-Բոն համեմունքներով",
+      "price": 35,
+      "image": "/images/menu/steak/2.jpg"
+    },
+    {
+      "id": 18,
+      "category": "steak",
+      "lang": "am",
+      "name": "Սիրլոան սթեյք",
+      "description": "Միջին եփած սիրլոան",
+      "price": 28,
+      "image": "/images/menu/steak/3.jpg"
+    },
+    {
+      "id": 19,
+      "category": "steak",
+      "lang": "am",
+      "name": "Ֆիլե Մինյոն",
+      "description": "Նուրբ ֆիլե սխտորային կարագով",
+      "price": 38,
+      "image": "/images/menu/steak/4.jpg"
+    },
+    {
+      "id": 20,
+      "category": "steak",
+      "lang": "am",
+      "name": "Պորտերհաուս սթեյք",
+      "description": "Ողջական կտոր երկու հոգու համար",
+      "price": 42,
+      "image": "/images/menu/steak/5.jpg"
+    },
+    {
+      "id": 21,
+      "category": "steak",
+      "lang": "am",
+      "name": "Ֆլեթ Այռոն սթեյք",
+      "description": "Հագեցած համ՝ ըստ պատվերի",
+      "price": 30,
+      "image": "/images/menu/steak/6.jpg"
+    },
+    {
+      "id": 22,
+      "category": "steak",
+      "lang": "am",
+      "name": "Դենվեր սթեյք",
+      "description": "Աղի ու հյութալի կտոր խոտաբույսերով",
+      "price": 31,
+      "image": "/images/menu/steak/7.jpg"
+    },
+    {
+      "id": 23,
+      "category": "steak",
+      "lang": "am",
+      "name": "Թոփ Սիրլոան",
+      "description": "Թեթև և համեղ",
+      "price": 29,
+      "image": "/images/menu/steak/8.jpg"
+    },
+    {
+      "id": 24,
+      "category": "steak",
+      "lang": "am",
+      "name": "Հենջեր սթեյք",
+      "description": "Հագեցած մսային համ",
+      "price": 33,
+      "image": "/images/menu/steak/9.jpg"
+    },
+    {
+      "id": 25,
+      "category": "steak",
+      "lang": "am",
+      "name": "Սկիրտ սթեյք",
+      "description": "Մարինացված համով",
+      "price": 28,
+      "image": "/images/menu/steak/10.jpg"
+    },
+    {
+      "id": 26,
+      "category": "steak",
+      "lang": "am",
+      "name": "Չակ Այր սթեյք",
+      "description": "Գին-բարեկարգ համեղ կտոր",
+      "price": 26,
+      "image": "/images/menu/steak/11.jpg"
+    },
+    {
+      "id": 27,
+      "category": "steak",
+      "lang": "am",
+      "name": "Տրի-Տիպ սթեյք",
+      "description": "Խորոված, ծխային համով",
+      "price": 30,
+      "image": "/images/menu/steak/12.jpg"
+    },
+    {
+      "id": 28,
+      "category": "steak",
+      "lang": "am",
+      "name": "Բլեյդ սթեյք",
+      "description": "Հագեցած և նուրբ կտոր",
+      "price": 27,
+      "image": "/images/menu/steak/13.jpg"
+    },
+    {
+      "id": 29,
+      "category": "steak",
+      "lang": "am",
+      "name": "Ռամփ սթեյք",
+      "description": "Ամբողջական համ",
+      "price": 29,
+      "image": "/images/menu/steak/14.jpg"
+    },
+    {
+      "id": 30,
+      "category": "steak",
+      "lang": "am",
+      "name": "Ֆլեթ սթեյք",
+      "description": "Հյութալի և նուրբ",
+      "price": 28,
+      "image": "/images/menu/steak/15.jpg"
+    },
+    
+
+    {
+      "id": 31,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Рибай стейк",
+      "description": "Сочный рибай, приготовленный до совершенства",
+      "price": 32,
+      "image": "/images/menu/steak/1.jpg"
+    },
+    {
+      "id": 32,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Ти-Бон стейк",
+      "description": "Классический ти-бон с травами",
+      "price": 35,
+      "image": "/images/menu/steak/2.jpg"
+    },
+    {
+      "id": 33,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Сирлойн стейк",
+      "description": "Нежирный сирлойн, приготовленный до средней прожарки",
+      "price": 28,
+      "image": "/images/menu/steak/3.jpg"
+    },
+    {
+      "id": 34,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Филе Миньон",
+      "description": "Нежное филе с чесночным маслом",
+      "price": 38,
+      "image": "/images/menu/steak/4.jpg"
+    },
+    {
+      "id": 35,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Портерхаус стейк",
+      "description": "Большой кусок на двоих",
+      "price": 42,
+      "image": "/images/menu/steak/5.jpg"
+    },
+    {
+      "id": 36,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Флэт Айрон стейк",
+      "description": "Насыщенный вкус по заказу",
+      "price": 30,
+      "image": "/images/menu/steak/6.jpg"
+    },
+    {
+      "id": 37,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Денвер стейк",
+      "description": "Сочный кусок с травами",
+      "price": 31,
+      "image": "/images/menu/steak/7.jpg"
+    },
+    {
+      "id": 38,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Топ Сирлойн",
+      "description": "Нежирный и вкусный",
+      "price": 29,
+      "image": "/images/menu/steak/8.jpg"
+    },
+    {
+      "id": 39,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Хэнгер стейк",
+      "description": "Насыщенный мясной вкус",
+      "price": 33,
+      "image": "/images/menu/steak/9.jpg"
+    },
+    {
+      "id": 40,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Скёрт стейк",
+      "description": "Маринованный для смелого вкуса",
+      "price": 28,
+      "image": "/images/menu/steak/10.jpg"
+    },
+    {
+      "id": 41,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Чак Ай стейк",
+      "description": "Доступный и вкусный кусок",
+      "price": 26,
+      "image": "/images/menu/steak/11.jpg"
+    },
+    {
+      "id": 42,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Три-Тип стейк",
+      "description": "Копченый вкус",
+      "price": 30,
+      "image": "/images/menu/steak/12.jpg"
+    },
+    {
+      "id": 43,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Блейд стейк",
+      "description": "Насыщенный и нежный кусок",
+      "price": 27,
+      "image": "/images/menu/steak/13.jpg"
+    },
+    {
+      "id": 44,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Рамп стейк",
+      "description": "Полный вкус",
+      "price": 29,
+      "image": "/images/menu/steak/14.jpg"
+    },
+    {
+      "id": 45,
+      "category": "steak",
+      "lang": "ru",
+      "name": "Флэт стейк",
+      "description": "Сочный и нежный",
+      "price": 28,
+      "image": "/images/menu/steak/15.jpg"
+    },
+
+     {
+      "id": 46,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Spaghetti Carbonara",
+      "description": "Classic carbonara with creamy sauce",
+      "price": 18,
+      "image": "/images/menu/pasta/1.jpg"
+    },
+    {
+      "id": 47,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Penne Arrabbiata",
+      "description": "Spicy tomato sauce with garlic",
+      "price": 16,
+      "image": "/images/menu/pasta/2.jpg"
+    },
+    {
+      "id": 48,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Fettuccine Alfredo",
+      "description": "Creamy Alfredo sauce with parmesan",
+      "price": 17,
+      "image": "/images/menu/pasta/3.jpg"
+    },
+    {
+      "id": 49,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Lasagna",
+      "description": "Layered pasta with meat and cheese",
+      "price": 20,
+      "image": "/images/menu/pasta/4.jpg"
+    },
+    {
+      "id": 50,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Pasta Primavera",
+      "description": "Pasta with fresh seasonal vegetables",
+      "price": 16,
+      "image": "/images/menu/pasta/5.jpg"
+    },
+    {
+      "id": 51,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Linguine with Pesto",
+      "description": "Fresh basil pesto with pine nuts",
+      "price": 18,
+      "image": "/images/menu/pasta/6.jpg"
+    },
+    {
+      "id": 52,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Ravioli Ricotta",
+      "description": "Stuffed ravioli with ricotta cheese",
+      "price": 19,
+      "image": "/images/menu/pasta/7.jpg"
+    },
+    {
+      "id": 53,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Tagliatelle Bolognese",
+      "description": "Rich meat sauce over tagliatelle",
+      "price": 20,
+      "image": "/images/menu/pasta/8.jpg"
+    },
+    {
+      "id": 54,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Gnocchi with Tomato Sauce",
+      "description": "Soft potato gnocchi in tomato sauce",
+      "price": 17,
+      "image": "/images/menu/pasta/9.jpg"
+    },
+    {
+      "id": 55,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Seafood Linguine",
+      "description": "Linguine with shrimp and clams",
+      "price": 22,
+      "image": "/images/menu/pasta/10.jpg"
+    },
+    {
+      "id": 56,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Mac and Cheese",
+      "description": "Classic creamy mac and cheese",
+      "price": 15,
+      "image": "/images/menu/pasta/11.jpg"
+    },
+    {
+      "id": 57,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Pappardelle Mushroom",
+      "description": "Wide pasta with creamy mushroom sauce",
+      "price": 19,
+      "image": "/images/menu/pasta/12.jpg"
+    },
+    {
+      "id": 58,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Fusilli Pesto Chicken",
+      "description": "Twisted pasta with chicken and pesto",
+      "price": 20,
+      "image": "/images/menu/pasta/13.jpg"
+    },
+    {
+      "id": 59,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Tortellini Spinach",
+      "description": "Cheese tortellini with spinach sauce",
+      "price": 18,
+      "image": "/images/menu/pasta/14.jpg"
+    },
+    {
+      "id": 60,
+      "category": "pasta",
+      "lang": "en",
+      "name": "Baked Ziti",
+      "description": "Baked pasta with tomato sauce and cheese",
+      "price": 19,
+      "image": "/images/menu/pasta/15.jpg"
+    },
+
+    {
+      "id": 61,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Սպագետի Կարբոնարա",
+      "description": "Կլասիկ կարբոնարա կրեմային սոուսով",
+      "price": 18,
+      "image": "/images/menu/pasta/1.jpg"
+    },
+    {
+      "id": 62,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Պեննե Արաբիատա",
+      "description": "Ածուխեղեղած սոուս սխտորով",
+      "price": 16,
+      "image": "/images/menu/pasta/2.jpg"
+    },
+    {
+      "id": 63,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Ֆետտուչին Ալֆրեդո",
+      "description": "Կրեմային Ալֆրեդո սոուս պարմեզանով",
+      "price": 17,
+      "image": "/images/menu/pasta/3.jpg"
+    },
+    {
+      "id": 64,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Լազանյա",
+      "description": "Շերտավոր պաստա մսով և պանիրով",
+      "price": 20,
+      "image": "/images/menu/pasta/4.jpg"
+    },
+    {
+      "id": 65,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Պաստա Պրիմավերա",
+      "description": "Պաստա սեզոնային բանջարեղենով",
+      "price": 16,
+      "image": "/images/menu/pasta/5.jpg"
+    },
+    {
+      "id": 66,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Լինգվին Պեստո",
+      "description": "Թարմ բազիլիկի պեստո պինդ ընկուզենիներով",
+      "price": 18,
+      "image": "/images/menu/pasta/6.jpg"
+    },
+    {
+      "id": 67,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Ռավիոլի Ռիկոտա",
+      "description": "Ռիկոտա պանրով լցված ռավիոլի",
+      "price": 19,
+      "image": "/images/menu/pasta/7.jpg"
+    },
+    {
+      "id": 68,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Տաղլիատել Բոլոնեզ",
+      "description": "Հագեցած մսային սոուս տաղլիատելիների վրա",
+      "price": 20,
+      "image": "/images/menu/pasta/8.jpg"
+    },
+    {
+      "id": 69,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Գնոկի Տոմատի Սոուսով",
+      "description": "Թույլ կարտոֆիլային գնոկի տոմատի սոուսով",
+      "price": 17,
+      "image": "/images/menu/pasta/9.jpg"
+    },
+    {
+      "id": 70,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Լինգվին Ծովամթերքով",
+      "description": "Լինգվին ծովախեցգետիններով և ծովախլոպներով",
+      "price": 22,
+      "image": "/images/menu/pasta/10.jpg"
+    },
+    {
+      "id": 71,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Մակ և Պանիր",
+      "description": "Կլասիկ կրեմային մակ և պանիր",
+      "price": 15,
+      "image": "/images/menu/pasta/11.jpg"
+    },
+    {
+      "id": 72,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Պապարդելե Օմաշի Սունկով",
+      "description": "Լայն պաստա կրեմային սունկի սոուսով",
+      "price": 19,
+      "image": "/images/menu/pasta/12.jpg"
+    },
+    {
+      "id": 73,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Ֆուսիլի Պեստո Հավով",
+      "description": "Կտրուկ պաստա հավով և պեստո սոուսով",
+      "price": 20,
+      "image": "/images/menu/pasta/13.jpg"
+    },
+    {
+      "id": 74,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Տորտելինի Սպինաչով",
+      "description": "Պանրով տորտելինի սպինաչ սոուսով",
+      "price": 18,
+      "image": "/images/menu/pasta/14.jpg"
+    },
+    {
+      "id": 75,
+      "category": "pasta",
+      "lang": "am",
+      "name": "Բեյքդ Զիտի",
+      "description": "Թխած պաստա տոմատի սոուսով և պանիրով",
+      "price": 19,
+      "image": "/images/menu/pasta/15.jpg"
+    },
+
+    {
+      "id": 76,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Спагетти Карбонара",
+      "description": "Классическая карбонара с кремовым соусом",
+      "price": 18,
+      "image": "/images/menu/pasta/1.jpg"
+    },
+    {
+      "id": 77,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Пенне Араббиата",
+      "description": "Острый томатный соус с чесноком",
+      "price": 16,
+      "image": "/images/menu/pasta/2.jpg"
+    },
+    {
+      "id": 78,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Феттуччине Альфредо",
+      "description": "Кремовый соус Альфредо с пармезаном",
+      "price": 17,
+      "image": "/images/menu/pasta/3.jpg"
+    },
+    {
+      "id": 79,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Лазанья",
+      "description": "Слоеная паста с мясом и сыром",
+      "price": 20,
+      "image": "/images/menu/pasta/4.jpg"
+    },
+    {
+      "id": 80,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Паста Примавера",
+      "description": "Паста с свежими сезонными овощами",
+      "price": 16,
+      "image": "/images/menu/pasta/5.jpg"
+    },
+    {
+      "id": 81,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Лингвини с Песто",
+      "description": "Свежий базиликовый песто с кедровыми орешками",
+      "price": 18,
+      "image": "/images/menu/pasta/6.jpg"
+    },
+    {
+      "id": 82,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Равиоли с Рикоттой",
+      "description": "Равиоли, фаршированные сыром рикотта",
+      "price": 19,
+      "image": "/images/menu/pasta/7.jpg"
+    },
+    {
+      "id": 83,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Тальятелле Болоньезе",
+      "description": "Насыщенный мясной соус с тальятелле",
+      "price": 20,
+      "image": "/images/menu/pasta/8.jpg"
+    },
+    {
+      "id": 84,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Ньоки с Томатным Соусом",
+      "description": "Мягкие картофельные ньоки в томатном соусе",
+      "price": 17,
+      "image": "/images/menu/pasta/9.jpg"
+    },
+    {
+      "id": 85,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Лингвини с Морепродуктами",
+      "description": "Лингвини с креветками и моллюсками",
+      "price": 22,
+      "image": "/images/menu/pasta/10.jpg"
+    },
+    {
+      "id": 86,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Макароны с Сыром",
+      "description": "Классические кремовые макароны с сыром",
+      "price": 15,
+      "image": "/images/menu/pasta/11.jpg"
+    },
+    {
+      "id": 87,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Паппарделле с Грибами",
+      "description": "Широкая паста с кремовым грибным соусом",
+      "price": 19,
+      "image": "/images/menu/pasta/12.jpg"
+    },
+    {
+      "id": 88,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Фузилли с Песто и Курицей",
+      "description": "Кручёная паста с курицей и соусом песто",
+      "price": 20,
+      "image": "/images/menu/pasta/13.jpg"
+    },
+    {
+      "id": 89,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Тортеллини со Шпинатом",
+      "description": "Сырные тортеллини с соусом из шпината",
+      "price": 18,
+      "image": "/images/menu/pasta/14.jpg"
+    },
+    {
+      "id": 90,
+      "category": "pasta",
+      "lang": "ru",
+      "name": "Запечённая Зити",
+      "description": "Запечённая паста с томатным соусом и сыром",
+      "price": 19,
+      "image": "/images/menu/pasta/15.jpg"
+    },
+    {
+      "id": 91,
+      "category": "salad",
+      "lang": "en",
+      "name": "Caesar Salad",
+      "description": "Crisp romaine with Caesar dressing and croutons",
+      "price": 12,
+      "image": "/images/menu/salad/1.jpg"
+    },
+    {
+      "id": 92,
+      "category": "salad",
+      "lang": "en",
+      "name": "Greek Salad",
+      "description": "Fresh vegetables with feta cheese and olives",
+      "price": 13,
+      "image": "/images/menu/salad/2.jpg"
+    },
+    {
+      "id": 93,
+      "category": "salad",
+      "lang": "en",
+      "name": "Caprese Salad",
+      "description": "Tomato, mozzarella, and basil with balsamic",
+      "price": 14,
+      "image": "/images/menu/salad/3.jpg"
+    },
+    {
+      "id": 94,
+      "category": "salad",
+      "lang": "en",
+      "name": "Cobb Salad",
+      "description": "Mixed greens with chicken, bacon, and avocado",
+      "price": 15,
+      "image": "/images/menu/salad/4.jpg"
+    },
+    {
+      "id": 95,
+      "category": "salad",
+      "lang": "en",
+      "name": "Spinach Salad",
+      "description": "Fresh spinach with nuts, berries, and vinaigrette",
+      "price": 13,
+      "image": "/images/menu/salad/5.jpg"
+    },
+    {
+      "id": 96,
+      "category": "salad",
+      "lang": "en",
+      "name": "Quinoa Salad",
+      "description": "Quinoa with vegetables and light dressing",
+      "price": 14,
+      "image": "/images/menu/salad/6.jpg"
+    },
+    {
+      "id": 97,
+      "category": "salad",
+      "lang": "en",
+      "name": "Arugula Salad",
+      "description": "Arugula with parmesan and lemon dressing",
+      "price": 13,
+      "image": "/images/menu/salad/7.jpg"
+    },
+    {
+      "id": 98,
+      "category": "salad",
+      "lang": "en",
+      "name": "Asian Chicken Salad",
+      "description": "Chicken with Asian-inspired dressing and noodles",
+      "price": 15,
+      "image": "/images/menu/salad/8.jpg"
+    },
+    {
+      "id": 99,
+      "category": "salad",
+      "lang": "en",
+      "name": "Waldorf Salad",
+      "description": "Apples, celery, walnuts, and mayonnaise",
+      "price": 12,
+      "image": "/images/menu/salad/9.jpg"
+    },
+    {
+      "id": 100,
+      "category": "salad",
+      "lang": "en",
+      "name": "Mediterranean Salad",
+      "description": "Cucumbers, olives, tomatoes, and feta",
+      "price": 13,
+      "image": "/images/menu/salad/10.jpg"
+    },
+    {
+      "id": 101,
+      "category": "salad",
+      "lang": "en",
+      "name": "Chef Salad",
+      "description": "Mixed greens with ham, turkey, cheese, and eggs",
+      "price": 14,
+      "image": "/images/menu/salad/11.jpg"
+    },
+    {
+      "id": 102,
+      "category": "salad",
+      "lang": "en",
+      "name": "Tomato Basil Salad",
+      "description": "Fresh tomatoes with basil and olive oil",
+      "price": 12,
+      "image": "/images/menu/salad/12.jpg"
+    },
+    {
+      "id": 103,
+      "category": "salad",
+      "lang": "en",
+      "name": "Beetroot Salad",
+      "description": "Roasted beets with goat cheese and greens",
+      "price": 13,
+      "image": "/images/menu/salad/13.jpg"
+    },
+    {
+      "id": 104,
+      "category": "salad",
+      "lang": "en",
+      "name": "Kale Salad",
+      "description": "Kale with nuts, dried fruits, and vinaigrette",
+      "price": 14,
+      "image": "/images/menu/salad/14.jpg"
+    },
+    {
+      "id": 105,
+      "category": "salad",
+      "lang": "en",
+      "name": "Avocado Salad",
+      "description": "Mixed greens with avocado and citrus dressing",
+      "price": 15,
+      "image": "/images/menu/salad/15.jpg"
+    },
+
+    {
+      "id": 106,
+      "category": "salad",
+      "lang": "am",
+      "name": "Քեեզար աղցան",
+      "description": "Թթված ռոմայն կանաչի՝ քեեզար սոուսով և կրուտոններով",
+      "price": 12,
+      "image": "/images/menu/salad/1.jpg"
+    },
+    {
+      "id": 107,
+      "category": "salad",
+      "lang": "am",
+      "name": "Հունական աղցան",
+      "description": "Թարմ բանջարեղեններ, փչիկ պանիր և ձիթապտուղներ",
+      "price": 13,
+      "image": "/images/menu/salad/2.jpg"
+    },
+    {
+      "id": 108,
+      "category": "salad",
+      "lang": "am",
+      "name": "Կապրեզե աղցան",
+      "description": "Տոմատ, մոցարելա և բազիլիկ բալզամիկով",
+      "price": 14,
+      "image": "/images/menu/salad/3.jpg"
+    },
+    {
+      "id": 109,
+      "category": "salad",
+      "lang": "am",
+      "name": "Կոբբ աղցան",
+      "description": "Խառնված կանաչիներ՝ հավ, բեկոն և ավոկադո",
+      "price": 15,
+      "image": "/images/menu/salad/4.jpg"
+    },
+    {
+      "id": 110,
+      "category": "salad",
+      "lang": "am",
+      "name": "Սպինաչի աղցան",
+      "description": "Թարմ սպինաչ՝ ընկույզ, հատապտուղ և վինիգրետ",
+      "price": 13,
+      "image": "/images/menu/salad/5.jpg"
+    },
+    {
+      "id": 111,
+      "category": "salad",
+      "lang": "am",
+      "name": "Քինոայի աղցան",
+      "description": "Քինոա՝ բանջարեղեններով և թեթև սոուսով",
+      "price": 14,
+      "image": "/images/menu/salad/6.jpg"
+    },
+    {
+      "id": 112,
+      "category": "salad",
+      "lang": "am",
+      "name": "Արուգուլայի աղցան",
+      "description": "Արուգուլա՝ պարմեզանով և կիտրոնային սոուսով",
+      "price": 13,
+      "image": "/images/menu/salad/7.jpg"
+    },
+    {
+      "id": 113,
+      "category": "salad",
+      "lang": "am",
+      "name": "Ասիական հավի աղցան",
+      "description": "Հավ՝ ասիական սոուսով և թթված լապշայով",
+      "price": 15,
+      "image": "/images/menu/salad/8.jpg"
+    },
+    {
+      "id": 114,
+      "category": "salad",
+      "lang": "am",
+      "name": "Վալդորֆ աղցան",
+      "description": "Խնձոր, սելերի, ընկույզ և մայոնեզ",
+      "price": 12,
+      "image": "/images/menu/salad/9.jpg"
+    },
+    {
+      "id": 115,
+      "category": "salad",
+      "lang": "am",
+      "name": "Միջերկրածովյան աղցան",
+      "description": "Վարունգ, ձիթապտուղ, տոմատ և փչիկ պանիր",
+      "price": 13,
+      "image": "/images/menu/salad/10.jpg"
+    },
+    {
+      "id": 116,
+      "category": "salad",
+      "lang": "am",
+      "name": "Խոհարարի աղցան",
+      "description": "Խառնված կանաչիներ՝ խոզապուխտ, թռչնամիս, պանիր և ձու",
+      "price": 14,
+      "image": "/images/menu/salad/11.jpg"
+    },
+    {
+      "id": 117,
+      "category": "salad",
+      "lang": "am",
+      "name": "Տոմատ-Բազիլիկ աղցան",
+      "description": "Թարմ տոմատ՝ բազիլիկով և ձիթապտղի յուղով",
+      "price": 12,
+      "image": "/images/menu/salad/12.jpg"
+    },
+    {
+      "id": 118,
+      "category": "salad",
+      "lang": "am",
+      "name": "Սվեկլայի աղցան",
+      "description": "Թխած սվեկլա՝ խոզ պանիրով և կանաչիներով",
+      "price": 13,
+      "image": "/images/menu/salad/13.jpg"
+    },
+    {
+      "id": 119,
+      "category": "salad",
+      "lang": "am",
+      "name": "Կեյլ աղցան",
+      "description": "Կեյլ՝ ընկույզ, չորացրած պտուղներ և վինիգրետ",
+      "price": 14,
+      "image": "/images/menu/salad/14.jpg"
+    },
+    {
+      "id": 120,
+      "category": "salad",
+      "lang": "am",
+      "name": "Ավոկադո աղցան",
+      "description": "Խառնված կանաչիներ՝ ավոկադո և կիտրոնային սոուսով",
+      "price": 15,
+      "image": "/images/menu/salad/15.jpg"
+    },
+
+    {
+      "id": 121,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Салат Цезарь",
+      "description": "Хрустящий ромэн с соусом Цезарь и крутонами",
+      "price": 12,
+      "image": "/images/menu/salad/1.jpg"
+    },
+    {
+      "id": 122,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Греческий салат",
+      "description": "Свежие овощи с фетой и оливками",
+      "price": 13,
+      "image": "/images/menu/salad/2.jpg"
+    },
+    {
+      "id": 123,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Капрезе",
+      "description": "Помидор, моцарелла и базилик с бальзамиком",
+      "price": 14,
+      "image": "/images/menu/salad/3.jpg"
+    },
+    {
+      "id": 124,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Салат Кобб",
+      "description": "Смешанная зелень с курицей, беконом и авокадо",
+      "price": 15,
+      "image": "/images/menu/salad/4.jpg"
+    },
+    {
+      "id": 125,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Шпинатный салат",
+      "description": "Свежий шпинат с орехами, ягодами и винегретом",
+      "price": 13,
+      "image": "/images/menu/salad/5.jpg"
+    },
+    {
+      "id": 126,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Салат с киноа",
+      "description": "Киноа с овощами и легкой заправкой",
+      "price": 14,
+      "image": "/images/menu/salad/6.jpg"
+    },
+    {
+      "id": 127,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Салат с рукколой",
+      "description": "Руккола с пармезаном и лимонной заправкой",
+      "price": 13,
+      "image": "/images/menu/salad/7.jpg"
+    },
+    {
+      "id": 128,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Азиатский куриный салат",
+      "description": "Курица с азиатской заправкой и лапшой",
+      "price": 15,
+      "image": "/images/menu/salad/8.jpg"
+    },
+    {
+      "id": 129,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Вальдорф салат",
+      "description": "Яблоки, сельдерей, грецкие орехи и майонез",
+      "price": 12,
+      "image": "/images/menu/salad/9.jpg"
+    },
+    {
+      "id": 130,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Средиземноморский салат",
+      "description": "Огурцы, оливки, помидоры и фета",
+      "price": 13,
+      "image": "/images/menu/salad/10.jpg"
+    },
+    {
+      "id": 131,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Салат Шеф",
+      "description": "Смешанная зелень с ветчиной, индейкой, сыром и яйцом",
+      "price": 14,
+      "image": "/images/menu/salad/11.jpg"
+    },
+    {
+      "id": 132,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Томатно-Базиликовый салат",
+      "description": "Свежие помидоры с базиликом и оливковым маслом",
+      "price": 12,
+      "image": "/images/menu/salad/12.jpg"
+    },
+    {
+      "id": 133,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Салат из свеклы",
+      "description": "Запеченная свекла с козьим сыром и зеленью",
+      "price": 13,
+      "image": "/images/menu/salad/13.jpg"
+    },
+    {
+      "id": 134,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Кейл салат",
+      "description": "Кейл с орехами, сухофруктами и винегретом",
+      "price": 14,
+      "image": "/images/menu/salad/14.jpg"
+    },
+    {
+      "id": 135,
+      "category": "salad",
+      "lang": "ru",
+      "name": "Салат с авокадо",
+      "description": "Смешанная зелень с авокадо и цитрусовой заправкой",
+      "price": 15,
+      "image": "/images/menu/salad/15.jpg"
+    }
+
+    
+  ],
+
+  "footer": [
+    {
+      "id": 1,
+      "lang": "en",
+      "heading": "Contact Us",
+      "address": "123 Main Street, City, Country",
+      "email": "info@example.com",
+      "phone": "+123 456 7890",
+      "icons": {
+        "location": "/images/footer/location.svg",
+        "email": "/images/footer/email.svg",
+        "phone": "/images/footer/phone.svg"
+      },
+      "socials": [
+        {
+          "id": 1,
+          "link": "https://facebook.com",
+          "image": "/images/footer/facebook.svg"
+        },
+        {
+          "id": 2,
+          "link": "https://instagram.com",
+          "image": "/images/footer/instagram.svg"
+        },
+        {
+          "id": 3,
+          "link": "https://twitter.com",
+          "image": "/images/footer/twitter.svg"
+        }
+      ],
+      "copyright": "© 2026 Restaurant. All Rights Reserved."
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "heading": "Կապ մեզ հետ",
+      "address": "Մայրաքաղաքային 123, Քաղաք, Երկիր",
+      "email": "info@example.com",
+      "phone": "+123 456 7890",
+      "icons": {
+        "location": "/images/footer/location.svg",
+        "email": "/images/footer/email.svg",
+        "phone": "/images/footer/phone.svg"
+      },
+      "socials": [
+        {
+          "id": 1,
+          "link": "https://facebook.com",
+          "image": "/images/footer/facebook.svg"
+        },
+        {
+          "id": 2,
+          "link": "https://instagram.com",
+          "image": "/images/footer/instagram.svg"
+        },
+        {
+          "id": 3,
+          "link": "https://twitter.com",
+          "image": "/images/footer/twitter.svg"
+        }
+      ],
+      "copyright": "© 2026 Ռեստորան. Բոլոր իրավունքները պաշտպանված են։"
+    },
+    {
+      "id": 3,
+      "lang": "ru",
+      "heading": "Свяжитесь с нами",
+      "address": "Главная улица 123, Город, Страна",
+      "email": "info@example.com",
+      "phone": "+123 456 7890",
+      "icons": {
+        "location": "/images/footer/location.svg",
+        "email": "/images/footer/email.svg",
+        "phone": "/images/footer/phone.svg"
+      },
+      "socials": [
+        {
+          "id": 1,
+          "link": "https://facebook.com",
+          "image": "/images/footer/facebook.svg"
+        },
+        {
+          "id": 2,
+          "link": "https://instagram.com",
+          "image": "/images/footer/instagram.svg"
+        },
+        {
+          "id": 3,
+          "link": "https://twitter.com",
+          "image": "/images/footer/twitter.svg"
+        }
+      ],
+      "copyright": "© 2026 Ресторан. Все права защищены."
+    }
+  ]
+}

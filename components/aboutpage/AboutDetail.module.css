@@ -1,0 +1,57 @@
+.aboutDetail {
+  width: 100%;
+  background: #fff;
+}
+
+
+.topContent {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 100px 20px 80px;
+  text-align: center;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1e3a5f;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 35px;
+}
+
+.parallax {
+  height: 520px;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 60px 40px;
+  max-width: 800px;
+  text-align: center;
+  color: #fff;
+}
+
+.overlay h3 {
+  font-size: 34px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.overlay p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+

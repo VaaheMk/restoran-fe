@@ -1,0 +1,144 @@
+.team {
+  padding: 96px 20px;
+  background: radial-gradient(circle at top left, rgba(202, 162, 77, 0.15), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(0, 0, 0, 0.06), transparent 55%),
+    #f7f5f2;
+}
+
+.headerRow {
+  max-width: 1200px;
+  margin: 0 auto 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.overtitle {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #caa24d;
+  margin-bottom: 6px;
+}
+
+.title {
+  font-family: 'Ubuntu', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 40px;
+  line-height: 1.1;
+  color: #191919;
+}
+
+.subtitle {
+  max-width: 420px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #7a7467;
+}
+
+.swiper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 36px;
+}
+
+.slide {
+  height: auto;
+}
+
+.card {
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+  transition: transform 260ms ease, box-shadow 260ms ease, translate 260ms ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.18);
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 24px 24px 0 0;
+  background: linear-gradient(135deg, #f1e2c2, #f7f2e7);
+}
+
+.image {
+  object-fit: cover;
+}
+
+.cardBody {
+  padding: 20px 22px 22px;
+}
+
+.name {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1c1812;
+}
+
+.role {
+  margin: 0;
+  color: #caa24d;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+:global(.swiper-button-next),
+:global(.swiper-button-prev) {
+  color: #caa24d;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+}
+
+:global(.swiper-button-next::after),
+:global(.swiper-button-prev::after) {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+:global(.swiper-button-next:hover),
+:global(.swiper-button-prev:hover) {
+  background: #caa24d;
+  color: #fff;
+}
+
+:global(.swiper-pagination-bullet) {
+  background: rgba(25, 25, 25, 0.25);
+}
+
+:global(.swiper-pagination-bullet-active) {
+  background: #caa24d;
+}
+
+@media (min-width: 768px) {
+  .team {
+    padding-inline: 40px;
+  }
+
+  .headerRow {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1280px) {
+  .title {
+    font-size: 46px;
+  }
+}

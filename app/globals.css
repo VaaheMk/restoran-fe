@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+:root {
+  --font-script: "Dancing Script", cursive;
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Poppins", sans-serif;
+  --gold: #d4a253;
+  --gold-dark: #b8893e;
+  --gold-light: #e8c97a;
+  --cream: #f7f5f2;
+  --cream-dark: #ebe7e1;
+  --dark-brown: #2c2416;
+  --text-muted: #6b5d52;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-body);
+}
+main{
+    flex: 1 1 auto;
+}

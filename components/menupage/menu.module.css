@@ -1,0 +1,215 @@
+
+.container {
+  padding: 100px 60px;
+  background: radial-gradient(circle at top, #0f2027, #0b141a 70%);
+  color: #ffffff;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+
+.title {
+  text-align: center;
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  letter-spacing: 3px;
+  background: linear-gradient(90deg, #f4c430, #ffd966);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.searchWrapper {
+  max-width: 520px;
+  margin: 0 auto 70px;
+}
+
+.searchBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.3s ease;
+}
+
+.searchBox:focus-within {
+  border-color: #f4c430;
+  box-shadow: 0 0 30px rgba(244, 196, 48, 0.35);
+}
+
+.searchIcon {
+  position: absolute;
+  left: 22px;
+  color: #f4c430;
+  opacity: 0.7;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 18px 52px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+}
+
+.searchInput::placeholder {
+  color: #9aaab5;
+}
+
+.searchClear {
+  position: absolute;
+  right: 14px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.searchClear:hover {
+  background: #f4c430;
+  color: #000;
+}
+
+
+.grid,
+.itemsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+}
+
+
+.card {
+  position: relative;
+  height: 380px;
+  border-radius: 26px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.45s ease, box-shadow 0.45s ease;
+}
+
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.75),
+    rgba(0,0,0,0.2),
+    transparent
+  );
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.45);
+}
+
+.card h3 {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  font-size: 28px;
+  z-index: 2;
+}
+
+
+.itemCard {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 22px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.12);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.itemCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+.itemCard img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.itemCard h4 {
+  margin: 18px 0 6px;
+  font-size: 20px;
+}
+
+.itemCard p {
+  font-size: 14px;
+  color: #b9c6cf;
+  margin: 10px 0;
+  min-height: 42px;
+}
+
+.itemCard span {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #f4c430;
+}
+
+
+.pagination {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.pagination button {
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.pagination button:hover {
+  background: rgba(244,196,48,0.25);
+}
+
+.pagination .active {
+  background: #f4c430;
+  color: #000;
+  font-weight: 600;
+}
+
+
+.noResults {
+  text-align: center;
+  font-size: 22px;
+  color: #9fb0bb;
+  padding: 80px 20px;
+}

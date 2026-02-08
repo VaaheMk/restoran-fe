@@ -1,0 +1,111 @@
+.Header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 24px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 100;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0));
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logoText {
+  font-family: var(--font-script), cursive;
+  font-size: 32px;
+  font-weight: 400;
+  color: var(--gold);
+  letter-spacing: 0.5px;
+}
+
+.navbars {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.navbars a {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  color: #ffffff;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbars a:hover {
+  color: var(--gold);
+}
+
+.navbars a:last-child {
+  padding: 10px 22px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.navbars a:last-child:hover {
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+}
+
+.languageDropdown {
+  position: relative;
+}
+
+.selectedLang {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.selectedLang img {
+  width: 18px;
+  height: 18px;
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 46px;
+  right: 0;
+  min-width: 80px;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+  border-radius: 6px;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: all 0.3s ease;
+}
+
+.languageDropdown:hover .dropdownMenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdownMenu p {
+  margin: 0;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.dropdownMenu p:hover {
+  background: rgba(212, 162, 83, 0.25);
+}
